@@ -1,0 +1,8 @@
+run = "python3 bot.py"
+
+[env]
+PYTHON_VERSION = "3.10"
+
+[packager]
+language = "python"
+packageName = "requirements.txt"
